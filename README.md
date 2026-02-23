@@ -33,7 +33,7 @@ To design and implement an end-to-end human detection pipeline using deep learni
 - Annotated using Roboflow
 - YOLO format annotations:
 
-##Project Structure
+## Project Structure
 ├── batch_images/
     ├──images.png
 ├── best/
